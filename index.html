@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prakash Behera — Brand Strategist & Marketing Specialist</title>
+  <meta name="description" content="Prakash Behera is a Brand Strategist and Marketing Specialist with expertise in FMCG, product development, and consumer insights. Based in Chennai, India." />
+  <meta property="og:title" content="Prakash Behera — Brand Strategist & Marketing Specialist" />
+  <meta property="og:description" content="Brand strategy, product development, and marketing excellence." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://prakashconnects.me" />
+
+  <!-- Fonts -->
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=zodiak@400,500,700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== DESIGN TOKENS ===== */
+    :root, [data-theme="light"] {
+      --text-xs:   clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      --text-sm:   clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --text-lg:   clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+      --text-xl:   clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
+      --text-2xl:  clamp(2rem, 1.2rem + 2.5vw, 3.5rem);
+      --text-3xl:  clamp(2.5rem, 1rem + 4vw, 5rem);
+      --text-hero: clamp(3rem, 0.5rem + 7vw, 7rem);
+
+      --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem;
+      --space-4: 1rem; --space-5: 1.25rem; --space-6: 1.5rem;
+      --space-8: 2rem; --space-10: 2.5rem; --space-12: 3rem;
+      --space-16: 4rem; --space-20: 5rem; --space-24: 6rem;
+
+      --color-bg:             #f7f6f2;
+      --color-surface:        #f9f8f5;
+      --color-surface-2:      #fbfbf9;
+      --color-surface-offset: #f0ede8;
+      --color-divider:        #dcd9d5;
+      --color-border:         #d4d1ca;
+      --color-text:           #1e1c17;
+      --color-text-muted:     #6b6a65;
+      --color-text-faint:     #b5b4af;
+      --color-text-inverse:   #f9f8f4;
+
+      --color-primary:        #1a5c3a;
+      --color-primary-hover:  #134428;
+      --color-primary-active: #0d2e1b;
+      --color-primary-highlight: #c8ddd1;
+      --color-accent-warm:    #c05e1a;
+
+      --radius-sm: 0.25rem; --radius-md: 0.5rem;
+      --radius-lg: 0.75rem; --radius-xl: 1.25rem;
+      --radius-full: 9999px;
+      --transition-interactive: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      --shadow-sm: 0 1px 3px oklch(0.2 0.01 80 / 0.07);
+      --shadow-md: 0 4px 14px oklch(0.2 0.01 80 / 0.09);
+      --shadow-lg: 0 12px 36px oklch(0.2 0.01 80 / 0.13);
+      --content-narrow: 640px; --content-default: 960px; --content-wide: 1200px;
+      --font-display: 'Zodiak', Georgia, serif;
+      --font-body: 'Cabinet Grotesk', 'Helvetica Neue', sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --color-bg:             #141310;
+      --color-surface:        #191815;
+      --color-surface-2:      #1e1d1a;
+      --color-surface-offset: #1b1a17;
+      --color-divider:        #2a2925;
+      --color-border:         #333129;
+      --color-text:           #d6d4ce;
+      --color-text-muted:     #7a7974;
+      --color-text-faint:     #504f4a;
+      --color-text-inverse:   #1e1c17;
+      --color-primary:        #5ba87a;
+      --color-primary-hover:  #4a9068;
+      --color-primary-active: #397855;
+      --color-primary-highlight: #2a3d32;
+      --color-accent-warm:    #e8864a;
+      --shadow-sm: 0 1px 3px oklch(0 0 0 / 0.25);
+      --shadow-md: 0 4px 14px oklch(0 0 0 / 0.35);
+      --shadow-lg: 0 12px 36px oklch(0 0 0 / 0.45);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      scroll-behavior: smooth;
+      scroll-padding-top: var(--space-20);
+    }
+    body {
+      min-height: 100dvh;
+      line-height: 1.65;
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      color: var(--color-text);
+      background-color: var(--color-bg);
+      transition: background-color 300ms ease, color 300ms ease;
+    }
+    img, picture, video, canvas, svg { display: block; max-width: 100%; height: auto; }
+    ul[role="list"], ol[role="list"] { list-style: none; }
+    input, button, textarea, select { font: inherit; color: inherit; }
+    h1, h2, h3, h4 { text-wrap: balance; line-height: 1.15; }
+    p, li { text-wrap: pretty; max-width: 70ch; }
+    ::selection { background: oklch(from var(--color-primary) l c h / 0.2); }
+    :focus-visible { outline: 2px solid var(--color-primary); outline-offset: 3px; border-radius: var(--radius-sm); }
+    button { cursor: pointer; background: none; border: none; }
+    a, button, [role="button"], input, textarea, select {
+      transition: color var(--transition-interactive), background var(--transition-interactive),
+                  border-color var(--transition-interactive), box-shadow var(--transition-interactive),
+                  opacity var(--transition-interactive);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+
+    .container { max-width: var(--content-default); margin-inline: auto; padding-inline: var(--space-6); }
+    .container--wide { max-width: var(--content-wide); margin-inline: auto; padding-inline: var(--space-6); }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: oklch(from var(--color-bg) l c h / 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--color-divider);
+    }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-block: var(--space-4);
+      max-width: var(--content-wide); margin-inline: auto; padding-inline: var(--space-6);
+    }
+    .nav-logo { display: flex; align-items: center; gap: var(--space-3); text-decoration: none; color: var(--color-text); }
+    .nav-logo svg { flex-shrink: 0; }
+    .nav-logo-text { font-family: var(--font-display); font-size: var(--text-base); font-weight: 700; letter-spacing: -0.02em; }
+    .nav-links { display: flex; align-items: center; gap: var(--space-6); list-style: none; }
+    .nav-links a {
+      font-size: var(--text-sm); font-weight: 500; color: var(--color-text-muted);
+      text-decoration: none; letter-spacing: 0.01em;
+    }
+    .nav-links a:hover { color: var(--color-text); }
+    .nav-cta {
+      font-size: var(--text-sm); font-weight: 600;
+      background: var(--color-primary); color: var(--color-text-inverse);
+      padding: var(--space-2) var(--space-5); border-radius: var(--radius-full);
+      text-decoration: none;
+    }
+    .nav-cta:hover { background: var(--color-primary-hover); }
+    .nav-actions { display: flex; align-items: center; gap: var(--space-4); }
+    .theme-toggle {
+      display: flex; align-items: center; justify-content: center;
+      width: 36px; height: 36px;
+      color: var(--color-text-muted); border-radius: var(--radius-full);
+    }
+    .theme-toggle:hover { color: var(--color-text); background: var(--color-surface-offset); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; padding: var(--space-2); }
+    .hamburger span { width: 22px; height: 2px; background: var(--color-text); border-radius: 2px; transition: all 200ms; }
+    .mobile-nav {
+      display: none; flex-direction: column; gap: var(--space-2);
+      padding: var(--space-4) var(--space-6) var(--space-6);
+      border-top: 1px solid var(--color-divider);
+      background: var(--color-surface);
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a {
+      font-size: var(--text-base); font-weight: 500; color: var(--color-text-muted);
+      text-decoration: none; padding: var(--space-2) 0;
+      border-bottom: 1px solid var(--color-divider);
+    }
+    .mobile-nav a:hover { color: var(--color-primary); }
+
+    .hero {
+      padding-block: clamp(var(--space-16), 10vw, var(--space-24));
+      border-bottom: 1px solid var(--color-divider);
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: var(--space-12); align-items: center;
+      max-width: var(--content-wide); margin-inline: auto; padding-inline: var(--space-6);
+    }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: var(--space-2);
+      font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--color-primary); margin-bottom: var(--space-5);
+    }
+    .hero-eyebrow span { width: 24px; height: 2px; background: var(--color-primary); border-radius: 2px; }
+    .hero h1 {
+      font-family: var(--font-display); font-size: var(--text-3xl);
+      font-weight: 700; letter-spacing: -0.03em; color: var(--color-text);
+      margin-bottom: var(--space-6); line-height: 1.05;
+    }
+    .hero h1 em { font-style: italic; color: var(--color-primary); }
+    .hero-desc {
+      font-size: var(--text-base); color: var(--color-text-muted);
+      max-width: 52ch; margin-bottom: var(--space-8); line-height: 1.7;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: var(--space-2);
+      font-size: var(--text-sm); font-weight: 600;
+      background: var(--color-primary); color: var(--color-text-inverse);
+      padding: var(--space-3) var(--space-6); border-radius: var(--radius-full);
+      text-decoration: none; border: 2px solid transparent;
+    }
+    .btn-primary:hover { background: var(--color-primary-hover); }
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: var(--space-2);
+      font-size: var(--text-sm); font-weight: 600;
+      border: 2px solid var(--color-border); color: var(--color-text);
+      padding: var(--space-3) var(--space-6); border-radius: var(--radius-full);
+      text-decoration: none; background: transparent;
+    }
+    .btn-secondary:hover { border-color: var(--color-primary); color: var(--color-primary); }
+    .hero-stats {
+      display: flex; gap: var(--space-8); margin-top: var(--space-10);
+      padding-top: var(--space-8); border-top: 1px solid var(--color-divider);
+    }
+    .stat-val {
+      font-family: var(--font-display); font-size: var(--text-2xl);
+      font-weight: 700; color: var(--color-text); letter-spacing: -0.03em;
+    }
+    .stat-label { font-size: var(--text-xs); color: var(--color-text-muted); margin-top: var(--space-1); font-weight: 500; letter-spacing: 0.03em; }
+    .hero-visual {
+      position: relative; border-radius: var(--radius-xl);
+      overflow: hidden; aspect-ratio: 4/5;
+      background: var(--color-surface-offset);
+      box-shadow: var(--shadow-lg);
+    }
+    .hero-visual img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-badge {
+      position: absolute; bottom: var(--space-5); left: var(--space-5);
+      background: oklch(from var(--color-bg) l c h / 0.92);
+      backdrop-filter: blur(10px); border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg); padding: var(--space-3) var(--space-4);
+      display: flex; align-items: center; gap: var(--space-3);
+    }
+    .hero-badge-dot { width: 10px; height: 10px; border-radius: 50%; background: #22c55e; flex-shrink: 0; }
+    .hero-badge-text { font-size: var(--text-xs); font-weight: 600; color: var(--color-text); }
+    .hero-badge-sub { font-size: var(--text-xs); color: var(--color-text-muted); }
+
+    .marquee-strip {
+      overflow: hidden; border-bottom: 1px solid var(--color-divider);
+      background: var(--color-surface); padding-block: var(--space-3);
+    }
+    .marquee-track {
+      display: flex; gap: var(--space-8); width: max-content;
+      animation: marquee 30s linear infinite;
+    }
+    .marquee-strip:hover .marquee-track { animation-play-state: paused; }
+    .marquee-item {
+      display: flex; align-items: center; gap: var(--space-3); white-space: nowrap;
+      font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--color-text-muted);
+    }
+    .marquee-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--color-primary); flex-shrink: 0; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    section { padding-block: clamp(var(--space-12), 8vw, var(--space-24)); }
+    .section-label {
+      display: inline-flex; align-items: center; gap: var(--space-2);
+      font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--color-primary); margin-bottom: var(--space-5);
+    }
+    .section-label span { width: 20px; height: 2px; background: var(--color-primary); border-radius: 2px; }
+    .section-title {
+      font-family: var(--font-display); font-size: var(--text-2xl);
+      font-weight: 700; color: var(--color-text); letter-spacing: -0.02em;
+      margin-bottom: var(--space-4); line-height: 1.1;
+    }
+    .section-desc { font-size: var(--text-base); color: var(--color-text-muted); max-width: 56ch; line-height: 1.7; }
+
+    #about { background: var(--color-surface); border-bottom: 1px solid var(--color-divider); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: var(--space-16); align-items: start; }
+    .about-image-wrap { position: relative; }
+    .about-image {
+      border-radius: var(--radius-xl); overflow: hidden; aspect-ratio: 3/4;
+      background: var(--color-surface-offset); box-shadow: var(--shadow-md);
+    }
+    .about-image img { width: 100%; height: 100%; object-fit: cover; }
+    .about-chip {
+      position: absolute; top: var(--space-5); right: calc(-1 * var(--space-6));
+      background: var(--color-primary); color: var(--color-text-inverse);
+      font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.06em;
+      padding: var(--space-2) var(--space-4); border-radius: var(--radius-full);
+      white-space: nowrap;
+    }
+    .about-content { padding-top: var(--space-2); }
+    .about-bio { font-size: var(--text-base); color: var(--color-text-muted); line-height: 1.75; margin-bottom: var(--space-6); }
+    .about-bio strong { color: var(--color-text); font-weight: 600; }
+    .about-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-8); }
+    .tag {
+      font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.04em;
+      background: var(--color-surface-offset); color: var(--color-text-muted);
+      border: 1px solid var(--color-border); border-radius: var(--radius-full);
+      padding: var(--space-1) var(--space-3);
+    }
+    .tag.accent { background: var(--color-primary-highlight); color: var(--color-primary); border-color: transparent; }
+    .credentials { display: flex; flex-direction: column; gap: var(--space-3); }
+    .credential {
+      display: flex; gap: var(--space-3); align-items: flex-start;
+      padding: var(--space-4); background: var(--color-surface-2);
+      border: 1px solid var(--color-border); border-radius: var(--radius-lg);
+    }
+    .credential-icon {
+      width: 36px; height: 36px; flex-shrink: 0;
+      background: var(--color-primary-highlight); border-radius: var(--radius-md);
+      display: flex; align-items: center; justify-content: center; color: var(--color-primary);
+    }
+    .credential-title { font-size: var(--text-sm); font-weight: 600; color: var(--color-text); }
+    .credential-sub { font-size: var(--text-xs); color: var(--color-text-muted); margin-top: 2px; }
+
+    #expertise { border-bottom: 1px solid var(--color-divider); }
+    .expertise-header { margin-bottom: var(--space-12); }
+    .expertise-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); }
+    .expertise-card {
+      background: var(--color-surface); border: 1px solid var(--color-border);
+      border-radius: var(--radius-xl); padding: var(--space-6);
+      transition: transform var(--transition-interactive), box-shadow var(--transition-interactive);
+    }
+    .expertise-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .expertise-icon {
+      width: 44px; height: 44px; border-radius: var(--radius-md);
+      background: var(--color-surface-offset); display: flex; align-items: center; justify-content: center;
+      color: var(--color-primary); margin-bottom: var(--space-4);
+    }
+    .expertise-card h3 { font-size: var(--text-base); font-weight: 700; color: var(--color-text); margin-bottom: var(--space-2); }
+    .expertise-card p { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.65; }
+    .expertise-card .skill-pills { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-top: var(--space-4); }
+    .skill-pill {
+      font-size: var(--text-xs); background: var(--color-surface-offset);
+      color: var(--color-text-faint); border-radius: var(--radius-full);
+      padding: 2px var(--space-2); font-weight: 500;
+    }
+
+    #experience { background: var(--color-surface); border-bottom: 1px solid var(--color-divider); }
+    .timeline { position: relative; max-width: 720px; }
+    .timeline::before {
+      content: ''; position: absolute; left: 18px; top: 6px;
+      width: 2px; height: calc(100% - 12px);
+      background: linear-gradient(to bottom, var(--color-primary), var(--color-divider));
+    }
+    .timeline-item { display: flex; gap: var(--space-6); margin-bottom: var(--space-8); position: relative; }
+    .timeline-dot {
+      width: 38px; height: 38px; flex-shrink: 0;
+      border-radius: 50%; background: var(--color-surface-2);
+      border: 2px solid var(--color-primary);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--color-primary); z-index: 1;
+    }
+    .timeline-content { flex: 1; padding-bottom: var(--space-6); border-bottom: 1px solid var(--color-divider); }
+    .timeline-item:last-child .timeline-content { border-bottom: none; }
+    .timeline-date {
+      font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--color-primary); margin-bottom: var(--space-2);
+    }
+    .timeline-role { font-size: var(--text-lg); font-weight: 700; font-family: var(--font-display); color: var(--color-text); margin-bottom: var(--space-1); }
+    .timeline-org { font-size: var(--text-sm); font-weight: 500; color: var(--color-text-muted); margin-bottom: var(--space-3); }
+    .timeline-desc { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.7; }
+    .timeline-desc li { margin-bottom: var(--space-1); list-style: disc; margin-left: var(--space-4); }
+
+    #work { border-bottom: 1px solid var(--color-divider); }
+    .work-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); }
+    .work-card {
+      background: var(--color-surface); border: 1px solid var(--color-border);
+      border-radius: var(--radius-xl); overflow: hidden;
+      transition: transform var(--transition-interactive), box-shadow var(--transition-interactive);
+    }
+    .work-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .work-card-image { aspect-ratio: 16/9; overflow: hidden; background: var(--color-surface-offset); }
+    .work-card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 400ms ease; }
+    .work-card:hover .work-card-image img { transform: scale(1.04); }
+    .work-card-body { padding: var(--space-5); }
+    .work-cat {
+      font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--color-primary); margin-bottom: var(--space-2);
+    }
+    .work-card h3 { font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; color: var(--color-text); margin-bottom: var(--space-2); }
+    .work-card p { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.65; }
+    .work-card-wide { grid-column: 1 / -1; }
+    .work-card-wide .work-card-image { aspect-ratio: 21/7; }
+
+    .philosophy {
+      padding-block: clamp(var(--space-12), 8vw, var(--space-20));
+      background: var(--color-primary); color: var(--color-text-inverse);
+      border-bottom: 1px solid var(--color-divider);
+    }
+    .philosophy blockquote {
+      font-family: var(--font-display); font-size: var(--text-2xl);
+      font-weight: 700; letter-spacing: -0.02em; line-height: 1.2;
+      max-width: 800px; margin-inline: auto;
+      text-align: center; font-style: italic;
+    }
+    .philosophy cite {
+      display: block; margin-top: var(--space-6);
+      font-family: var(--font-body); font-style: normal; font-size: var(--text-sm);
+      opacity: 0.7; text-align: center; font-weight: 500;
+    }
+
+    #contact { background: var(--color-surface); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-12); align-items: start; }
+    .contact-info .section-title { margin-bottom: var(--space-6); }
+    .contact-desc { font-size: var(--text-base); color: var(--color-text-muted); line-height: 1.7; margin-bottom: var(--space-8); }
+    .contact-links { display: flex; flex-direction: column; gap: var(--space-3); }
+    .contact-link {
+      display: flex; align-items: center; gap: var(--space-3);
+      text-decoration: none; color: var(--color-text);
+      padding: var(--space-3) var(--space-4); background: var(--color-surface-2);
+      border: 1px solid var(--color-border); border-radius: var(--radius-lg);
+      font-size: var(--text-sm); font-weight: 500;
+    }
+    .contact-link:hover { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-highlight); }
+    .contact-link svg { color: var(--color-text-muted); flex-shrink: 0; }
+    .contact-link:hover svg { color: var(--color-primary); }
+    .contact-form { display: flex; flex-direction: column; gap: var(--space-4); }
+    .form-group { display: flex; flex-direction: column; gap: var(--space-2); }
+    .form-group label { font-size: var(--text-sm); font-weight: 600; color: var(--color-text); }
+    .form-group input, .form-group textarea {
+      background: var(--color-surface-2); border: 1px solid var(--color-border);
+      border-radius: var(--radius-md); padding: var(--space-3) var(--space-4);
+      font-size: var(--text-sm); color: var(--color-text); outline: none;
+      resize: vertical;
+    }
+    .form-group input:focus, .form-group textarea:focus { border-color: var(--color-primary); box-shadow: 0 0 0 3px oklch(from var(--color-primary) l c h / 0.12); }
+    .form-group textarea { min-height: 120px; }
+    .form-submit {
+      font-size: var(--text-sm); font-weight: 600;
+      background: var(--color-primary); color: var(--color-text-inverse);
+      padding: var(--space-3) var(--space-8); border-radius: var(--radius-full);
+      align-self: flex-start; border: none; cursor: pointer;
+    }
+    .form-submit:hover { background: var(--color-primary-hover); }
+
+    footer {
+      background: var(--color-surface-2);
+      border-top: 1px solid var(--color-divider);
+      padding-block: var(--space-8);
+    }
+    .footer-inner {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--space-4);
+      max-width: var(--content-wide); margin-inline: auto; padding-inline: var(--space-6);
+    }
+    .footer-copy { font-size: var(--text-xs); color: var(--color-text-muted); }
+    .footer-links { display: flex; gap: var(--space-5); }
+    .footer-links a { font-size: var(--text-xs); color: var(--color-text-muted); text-decoration: none; font-weight: 500; }
+    .footer-links a:hover { color: var(--color-primary); }
+
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 600ms ease, transform 600ms ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-visual { max-width: 340px; margin-inline: auto; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-chip { right: 0; top: var(--space-4); }
+      .expertise-grid { grid-template-columns: 1fr 1fr; }
+      .work-grid { grid-template-columns: 1fr; }
+      .work-card-wide { grid-column: unset; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .hero-stats { gap: var(--space-5); }
+    }
+    @media (max-width: 480px) {
+      .expertise-grid { grid-template-columns: 1fr; }
+      .hero-actions { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#main" class="sr-only">Skip to main content</a>
+
+  <header>
+    <nav aria-label="Primary navigation">
+      <a href="#" class="nav-logo" aria-label="Prakash Behera — Home">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="var(--color-primary)"/>
+          <text x="16" y="23" text-anchor="middle" font-family="serif" font-size="18" font-weight="bold" fill="white">P</text>
+        </svg>
+        <span class="nav-logo-text">Prakash Behera</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#work">Work</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode" title="Toggle theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#contact" class="nav-cta">Hire Me</a>
+        <button class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow"><span></span> Brand Strategist · Chennai, India</div>
+          <h1>Brands that <em>connect</em>, strategies that convert</h1>
+          <p class="hero-desc">
+            I'm Prakash Behera — a marketing specialist with 3+ years driving brand growth across FMCG, fragrance, and product development. I turn consumer insights into campaigns that move the needle.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              View My Work
+            </a>
+            <a href="#contact" class="btn-secondary">Let's Connect</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-val">3+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div>
+              <div class="stat-val">15+</div>
+              <div class="stat-label">Campaigns Executed</div>
+            </div>
+            <div>
+              <div class="stat-val">2</div>
+              <div class="stat-label">Ventures Founded</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <img
+            src="https://picsum.photos/seed/marketing-professional/480/600"
+            alt="Prakash Behera — Brand Strategist"
+            width="480" height="600" loading="eager" decoding="async"
+          />
+          <div class="hero-badge">
+            <div class="hero-badge-dot"></div>
+            <div>
+              <div class="hero-badge-text">Open to Opportunities</div>
+              <div class="hero-badge-sub">Brand Manager · Marketing Lead</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item"><span class="marquee-dot"></span>Brand Strategy</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>FMCG Marketing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Consumer Insights</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Product Development</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>ATL / BTL Campaigns</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Digital Marketing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Market Research</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Fragrance Industry</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Co-Founder · Aromasymphonies</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>MBA Finance & Marketing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Brand Strategy</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>FMCG Marketing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Consumer Insights</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Product Development</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>ATL / BTL Campaigns</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Digital Marketing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Market Research</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Fragrance Industry</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Co-Founder · Aromasymphonies</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>MBA Finance & Marketing</span>
+      </div>
+    </div>
+
+    <section id="about" aria-labelledby="about-title">
+      <div class="container--wide">
+        <div class="about-grid">
+          <div class="about-image-wrap reveal">
+            <div class="about-image">
+              <img src="https://picsum.photos/seed/prakash-professional/380/500" alt="Prakash Behera" width="380" height="500" loading="lazy" decoding="async" />
+            </div>
+            <span class="about-chip">Co-Founder @ Aromasymphonies</span>
+          </div>
+          <div class="about-content reveal">
+            <div class="section-label"><span></span>About Me</div>
+            <h2 id="about-title" class="section-title">The mind behind the brand</h2>
+            <p class="about-bio">I'm a <strong>Marketing Specialist and Brand Strategist</strong> based in Chennai with a rare combination: an <strong>MBA in Finance & Marketing</strong> and a <strong>Doctorate in Chemistry</strong>. This lets me bridge the gap between science-backed product development and emotionally resonant brand storytelling.</p>
+            <p class="about-bio">As co-founder of <strong>Aromasymphonies Private Limited</strong>, I've led everything from fragrance formulation and supplier sourcing to brand positioning and campaign execution — giving me a 360° view of how great products become great brands.</p>
+            <div class="about-tags">
+              <span class="tag accent">Brand Strategy</span>
+              <span class="tag accent">FMCG</span>
+              <span class="tag accent">Product Development</span>
+              <span class="tag">MBA</span>
+              <span class="tag">PhD Chemistry</span>
+              <span class="tag">Chennai</span>
+              <span class="tag">Odisha</span>
+              <span class="tag">AI Tools</span>
+            </div>
+            <div class="credentials">
+              <div class="credential">
+                <div class="credential-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                </div>
+                <div>
+                  <div class="credential-title">MBA — Finance & Marketing</div>
+                  <div class="credential-sub">Dual specialisation · Business & brand acumen</div>
+                </div>
+              </div>
+              <div class="credential">
+                <div class="credential-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                </div>
+                <div>
+                  <div class="credential-title">Doctorate — Chemistry / Polymer Science</div>
+                  <div class="credential-sub">Product formulation & technical expertise</div>
+                </div>
+              </div>
+              <div class="credential">
+                <div class="credential-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <div>
+                  <div class="credential-title">Co-Founder — Aromasymphonies Pvt. Ltd.</div>
+                  <div class="credential-sub">Fragrance brand · Chennai, India</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="expertise" aria-labelledby="expertise-title">
+      <div class="container--wide">
+        <div class="expertise-header reveal">
+          <div class="section-label"><span></span>What I Do</div>
+          <h2 id="expertise-title" class="section-title">Core areas of expertise</h2>
+          <p class="section-desc">From strategy to execution — I cover the full brand-building spectrum with a bias for measurable outcomes.</p>
+        </div>
+        <div class="expertise-grid">
+          <div class="expertise-card reveal">
+            <div class="expertise-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg></div>
+            <h3>Brand Strategy</h3>
+            <p>Positioning, messaging architecture, and identity systems that create lasting brand equity across consumer segments.</p>
+            <div class="skill-pills"><span class="skill-pill">Positioning</span><span class="skill-pill">Messaging</span><span class="skill-pill">Identity</span><span class="skill-pill">Equity</span></div>
+          </div>
+          <div class="expertise-card reveal">
+            <div class="expertise-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+            <h3>Campaign Management</h3>
+            <p>End-to-end ATL & BTL campaign planning, briefing, execution, and post-campaign analysis for FMCG brands.</p>
+            <div class="skill-pills"><span class="skill-pill">ATL</span><span class="skill-pill">BTL</span><span class="skill-pill">360° Campaigns</span><span class="skill-pill">OOH</span></div>
+          </div>
+          <div class="expertise-card reveal">
+            <div class="expertise-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+            <h3>Consumer Insights</h3>
+            <p>Market research, consumer behaviour analysis, and data-driven insight generation to guide product and campaign strategy.</p>
+            <div class="skill-pills"><span class="skill-pill">Research</span><span class="skill-pill">Surveys</span><span class="skill-pill">Segmentation</span><span class="skill-pill">Trends</span></div>
+          </div>
+          <div class="expertise-card reveal">
+            <div class="expertise-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+            <h3>Product Development</h3>
+            <p>Formulation, stability testing, supplier sourcing, and go-to-market planning for cosmetic and fragrance products.</p>
+            <div class="skill-pills"><span class="skill-pill">Formulation</span><span class="skill-pill">Testing</span><span class="skill-pill">Sourcing</span><span class="skill-pill">GTM</span></div>
+          </div>
+          <div class="expertise-card reveal">
+            <div class="expertise-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+            <h3>Personal Branding</h3>
+            <p>LinkedIn strategy, content calendars, and digital presence building that positions professionals as industry voices.</p>
+            <div class="skill-pills"><span class="skill-pill">LinkedIn</span><span class="skill-pill">Content</span><span class="skill-pill">Portfolio</span><span class="skill-pill">SEO</span></div>
+          </div>
+          <div class="expertise-card reveal">
+            <div class="expertise-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+            <h3>Digital Marketing</h3>
+            <p>Performance marketing, social media strategy, and AI-assisted content creation across owned, earned, and paid channels.</p>
+            <div class="skill-pills"><span class="skill-pill">Social Media</span><span class="skill-pill">SEO</span><span class="skill-pill">AI Tools</span><span class="skill-pill">Analytics</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="reveal" style="margin-bottom: var(--space-12);">
+          <div class="section-label"><span></span>Career Journey</div>
+          <h2 id="experience-title" class="section-title">Where I've made an impact</h2>
+        </div>
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2022 – Present · 3+ yrs</div>
+              <div class="timeline-role">Co-Founder & Marketing Specialist</div>
+              <div class="timeline-org">Aromasymphonies Private Limited · Chennai, India</div>
+              <ul class="timeline-desc">
+                <li>Led brand positioning, identity, and go-to-market strategy for a fragrance startup from ground up</li>
+                <li>Managed product formulation, supplier negotiations, and stability testing pipelines</li>
+                <li>Acting Head of Marketing — overseeing ATL/BTL campaigns, digital presence, and consumer research</li>
+                <li>Built B2B partnerships and distribution channels across markets</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Hospitality Marketing</div>
+              <div class="timeline-role">Marketing Specialist</div>
+              <div class="timeline-org">Hospitality Sector · India</div>
+              <ul class="timeline-desc">
+                <li>Executed integrated marketing campaigns for hospitality brands across digital and offline channels</li>
+                <li>Managed social media content strategy, photography briefs, and brand guidelines</li>
+                <li>Conducted market research and competitive analysis to inform campaign positioning</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Doctorate Research</div>
+              <div class="timeline-role">Research Scholar — Chemistry & Polymer Science</div>
+              <div class="timeline-org">University Research Programme · India</div>
+              <ul class="timeline-desc">
+                <li>Conducted advanced research in polymer science and chemical formulation</li>
+                <li>Published academic research; built analytical and data interpretation skills</li>
+                <li>Applied chemistry knowledge to cosmetics and fragrance product development</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" aria-labelledby="work-title">
+      <div class="container--wide">
+        <div class="reveal" style="margin-bottom: var(--space-10);">
+          <div class="section-label"><span></span>Selected Work</div>
+          <h2 id="work-title" class="section-title">Projects & campaigns</h2>
+          <p class="section-desc">A snapshot of strategy, creativity, and execution across brand and marketing initiatives.</p>
+        </div>
+        <div class="work-grid">
+          <div class="work-card work-card-wide reveal">
+            <div class="work-card-image"><img src="https://picsum.photos/seed/fragrance-brand/900/300" alt="Aromasymphonies Brand Launch" width="900" height="300" loading="lazy" decoding="async" /></div>
+            <div class="work-card-body">
+              <div class="work-cat">Brand Launch · Fragrance</div>
+              <h3>Aromasymphonies — Brand from Zero to Market</h3>
+              <p>Built the entire brand identity, product line, and go-to-market strategy for a premium fragrance startup. Led formulation, positioning, packaging, and campaign planning end-to-end.</p>
+            </div>
+          </div>
+          <div class="work-card reveal">
+            <div class="work-card-image"><img src="https://picsum.photos/seed/fmcg-campaign/450/253" alt="FMCG Campaign Strategy" width="450" height="253" loading="lazy" decoding="async" /></div>
+            <div class="work-card-body">
+              <div class="work-cat">Campaign Strategy · FMCG</div>
+              <h3>360° ATL/BTL Campaign Management</h3>
+              <p>Planned and executed integrated campaigns across print, OOH, digital, and in-store activation, driving measurable brand recall and sales lift.</p>
+            </div>
+          </div>
+          <div class="work-card reveal">
+            <div class="work-card-image"><img src="https://picsum.photos/seed/consumer-research/450/253" alt="Consumer Insights Research" width="450" height="253" loading="lazy" decoding="async" /></div>
+            <div class="work-card-body">
+              <div class="work-cat">Research · Consumer Insights</div>
+              <h3>Consumer Behaviour & Market Research</h3>
+              <p>Conducted qualitative and quantitative research to surface actionable insights that shaped brand messaging and product iteration cycles.</p>
+            </div>
+          </div>
+          <div class="work-card reveal">
+            <div class="work-card-image"><img src="https://picsum.photos/seed/personal-brand/450/253" alt="Personal Branding & LinkedIn" width="450" height="253" loading="lazy" decoding="async" /></div>
+            <div class="work-card-body">
+              <div class="work-cat">Personal Brand · Digital</div>
+              <h3>LinkedIn Strategy & Personal Brand Building</h3>
+              <p>Developed a content-first LinkedIn strategy and personal website (prakashconnects.me) to establish thought leadership in brand management and FMCG marketing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="philosophy reveal">
+      <div class="container">
+        <blockquote>
+          "Great brands don't just sell products — they create belonging. My work lives at the intersection of science, strategy, and story."
+          <cite>— Prakash Behera</cite>
+        </blockquote>
+      </div>
+    </div>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container--wide">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="section-label"><span></span>Get In Touch</div>
+            <h2 id="contact-title" class="section-title">Let's build something together</h2>
+            <p class="contact-desc">I'm currently open to Brand Manager, Marketing Lead, and FMCG roles. Whether you have a full-time opportunity or a consulting project, I'd love to connect.</p>
+            <div class="contact-links">
+              <a href="https://linkedin.com/in/prakashbehera" class="contact-link" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                linkedin.com/in/prakashbehera
+              </a>
+              <a href="mailto:hello@prakashconnects.me" class="contact-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                hello@prakashconnects.me
+              </a>
+              <a href="https://github.com/beingbe98" class="contact-link" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                github.com/beingbe98
+              </a>
+            </div>
+          </div>
+          <div class="reveal">
+            <form class="contact-form" onsubmit="handleSubmit(event)" novalidate>
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Priya Sharma" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="priya@company.com" required autocomplete="email" />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Brand Manager Opportunity · Full-time" />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell me about the role or project..." required></textarea>
+              </div>
+              <button type="submit" class="form-submit" id="submitBtn">Send Message →</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-copy">© 2026 Prakash Behera · <a href="https://prakashconnects.me" style="color:var(--color-primary); text-decoration:none;">prakashconnects.me</a></p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const t = document.querySelector('[data-theme-toggle]');
+      const r = document.documentElement;
+      let d = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      r.setAttribute('data-theme', d);
+      function updateIcon() {
+        t.innerHTML = d === 'dark'
+          ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+          : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+        t.setAttribute('aria-label', 'Switch to ' + (d === 'dark' ? 'light' : 'dark') + ' mode');
+      }
+      updateIcon();
+      t.addEventListener('click', () => {
+        d = d === 'dark' ? 'light' : 'dark';
+        r.setAttribute('data-theme', d);
+        updateIcon();
+      });
+    })();
+
+    const ham = document.querySelector('.hamburger');
+    const mobileNav = document.querySelector('.mobile-nav');
+    ham.addEventListener('click', () => {
+      const open = mobileNav.classList.toggle('open');
+      ham.setAttribute('aria-expanded', open);
+    });
+    mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileNav.classList.remove('open');
+      ham.setAttribute('aria-expanded', 'false');
+    }));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      btn.textContent = 'Message Sent ✓';
+      btn.style.background = '#22c55e';
+      btn.disabled = true;
+      setTimeout(() => { btn.textContent = 'Send Message →'; btn.style.background = ''; btn.disabled = false; e.target.reset(); }, 3000);
+    }
+  </script>
+</body>
+</html>
